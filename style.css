@@ -91,7 +91,7 @@ a:hover{
     .navbar{
         flex-direction:column;
         height:auto;
-        padding:15px;
+        padding:20px;
     }
 
 }
